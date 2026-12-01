@@ -200,3 +200,13 @@ footer p{margin:0 0 14px;font-weight:600;color:#ffd9cc}
 .grid4{gap:12px}.pc .tx{padding:12px}.pc .btn{padding:11px 10px;font-size:15px}
 .fgrid{grid-template-columns:1fr}.cartbtn span{display:none}.lang{display:none}.sticky{display:flex}.sticky.on{display:flex}
 .cmp>div{grid-template-columns:auto 1fr}.cmp .big{grid-column:1/3}.buy .price{font-size:36px}}
+
+/* phone safety: nothing may push the page sideways */
+html,body{overflow-x:clip}
+.hero{overflow:hidden}
+@media(max-width:600px){
+ .hero .photo{width:min(300px,86%);margin:0 auto}
+ .hero .stk{font-size:12px;padding:7px 12px}
+ .hero .stk.round{width:64px;height:64px;font-size:11px}
+ .hero .stk.cream{max-width:46vw}
+}
